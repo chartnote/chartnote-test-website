@@ -21,6 +21,7 @@ never be committed or referenced from client code.
 | `ZAPIER_HOOK_PLAYBOOK` | `playbook` | `/playbook` and `leads.chartnote.com` (`public/playbook/main.js`) |
 | `ZAPIER_HOOK_DEMO` | `demo` | `/demo` (`public/demo/index.html`) |
 | `ZAPIER_HOOK_ACP2026` | `acp2026` | `/acp2026` (`public/acp2026/index.html`) |
+| `ZAPIER_HOOK_RESIDENCY` | `residency` | `chartnote.com/residency-programs` (in `chartnote-core`) |
 
 Set each one in Vercel (Project → Settings → Environment Variables) for
 Production and Preview, to the full `https://hooks.zapier.com/hooks/catch/...`
